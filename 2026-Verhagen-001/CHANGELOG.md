@@ -2,7 +2,7 @@
 
 All notable changes to this module are documented in this file.
 
-## [1.0.0] - 2026-11-13
+## [1.0.0] - 2026-11-30
 
 ### Added
 - Patch-only Dijkstra with a binary-heap frontier (`accumulate-cost`), producing a full cost-distance surface and predecessor pointers.
