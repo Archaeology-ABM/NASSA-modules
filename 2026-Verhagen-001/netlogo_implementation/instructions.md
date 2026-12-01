@@ -42,4 +42,3 @@ Put the cost raster in the `input` folder (next to `DijkstraLCP.nlogo`) as `tobl
 
 - After changing the raster or running `setup` again, the graph is rebuilt automatically the next time `go` is run with the nw method.
 - Unreachable patches have `acc-cost = 1e30` in both methods.
-- The `output/` folder is for example results (for instance a CSV with the path coordinates).
